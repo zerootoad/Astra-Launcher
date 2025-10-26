@@ -1,0 +1,35 @@
+[launcher]
+  name = "AstraLauncher"
+  version = "0.0.1"
+  close_on_launch = true
+  admin_mode = false
+  background_images = true
+
+[minecraft]
+  username = "SteveFromAstra"
+  uuid = "d6a8b8e5-1234-5678-9abc-def012345678"
+  version = "1.21.5"
+  demo_mode = false
+  width = 1280
+  height = 720
+  user_type = "mojang"
+  version_type = "release"
+  [minecraft.auth]
+    access_token = "abc123xyz456"
+    client_id = "client123"
+    xuid = "1234567890"
+  [minecraft.paths]
+    game_directory = "/home/zeroo/.astralauncher"
+    versions_directory = "/home/zeroo/.astralauncher/versions"
+    libraries_directory = "/home/zeroo/.astralauncher/libraries"
+    javas_directory = "/home/zeroo/.astralauncher/javas"
+    assets_directory = "/home/zeroo/.astralauncher/assets"
+    natives_directory = "/home/zeroo/.astralauncher/natives"
+    quick_play_path = "/home/zeroo/.astralauncher/quickplay"
+  [minecraft.features]
+    is_demo_user = false
+    has_custom_resolution = true
+    has_quick_plays_support = false
+    is_quick_play_singleplayer = false
+    is_quick_play_multiplayer = false
+    is_quick_play_realms = false
